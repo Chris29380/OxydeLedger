@@ -29,6 +29,8 @@ Le projet est structuré en plusieurs crates (modules) pour garantir un couplage
 - **Fintech** : Gestion de portefeuilles et transactions.
 - **Supply Chain** : Suivi du cycle de vie des produits et logistique.
 
+Pour plus d'informations sur nos solutions, visitez [cdtfivem.com](https://cdtfivem.com) ou consultez notre page dédiée : [Oxide Solutions](https://cdtfivem.com/solutions/oxyde).
+
 ---
 
 <a name="english"></a>
@@ -55,6 +57,8 @@ The project is structured into several crates (modules) to ensure loose coupling
 - **ERP** : Native auditability, financial consistency, and modular scalability.
 - **Fintech** : Portfolio and transaction management.
 - **Supply Chain** : Product lifecycle tracking and logistics.
+
+For more information about our solutions, visit [cdtfivem.com](https://cdtfivem.com) or check our dedicated page: [Oxide Solutions](https://cdtfivem.com/solutions/oxyde).
 
 ---
 
